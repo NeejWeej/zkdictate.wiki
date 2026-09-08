@@ -1,0 +1,7 @@
+- [Home](Home)
+- [Getting started](Getting-started)
+- [Recording and keys](Recording)
+- [Models](Models)
+- [Clipboard backups](Clipboard-backups)
+- [Clipboard, notes, and files](Outputs)
+- [Privacy and troubleshooting](Privacy-and-troubleshooting)
